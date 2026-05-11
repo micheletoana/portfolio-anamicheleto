@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Ana Paula Micheleto — Especialista em Implantação Digital e Desenvolvedora C# Júnior." />
+  <title>Ana Paula Micheleto · Portfólio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══ NAVEGAÇÃO ══════════════════════════════════════════════ -->
+  <nav>
+    <a href="index.html" class="nav-logo">ana.micheleto</a>
+
+    <button class="hamburger" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="experiencia.html">Experiência</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══ HERO ═══════════════════════════════════════════════════ -->
+  <main>
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+
+      <div class="container hero-content">
+
+        <p class="hero-eyebrow reveal">✦ Disponível para novos projetos</p>
+
+        <h1 class="reveal reveal-delay-1">
+          Ana Paula<br>
+          <span class="line-accent">Micheleto</span>
+        </h1>
+
+        <!-- O span abaixo é preenchido dinamicamente pelo JS (efeito typing) -->
+        <p class="hero-description reveal reveal-delay-2">
+          <span id="typing-text"></span><span class="cursor">|</span>
+        </p>
+
+        <div class="hero-cta reveal reveal-delay-3">
+          <a href="sobre.html" class="btn btn-primary">Conheça meu trabalho →</a>
+          <a href="contato.html" class="btn btn-outline">Entre em contato</a>
+        </div>
+
+        <div class="hero-stats reveal reveal-delay-4">
+          <div class="stat-item">
+            <span class="stat-number">5<span>+</span></span>
+            <span class="stat-label">Anos de experiência</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">80<span>%</span></span>
+            <span class="stat-label">Automação WhatsApp</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">5<span>×</span></span>
+            <span class="stat-label">Equipes lideradas</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="scroll-hint">scroll</div>
+    </section>
+
+    <!-- ══ PREVIEW — DESTAQUE RÁPIDO ══════════════════════════ -->
+    <section style="padding-top: 0;">
+      <div class="container">
+
+        <p class="section-label reveal">Destaques</p>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
+
+          <article class="card reveal reveal-delay-1">
+            <p class="section-label" style="margin-bottom:0.75rem;">API & Integrações</p>
+            <h3 style="margin-bottom:0.75rem;">REST · SOAP · JSON · XML</h3>
+            <p style="color:var(--muted); font-size:0.88rem; line-height:1.7;">
+              5 anos integrando sistemas via APIs REST e SOAP, manipulando payloads JSON/JSONPath e XML, validando contratos com Postman em homologação e produção.
+            </p>
+          </article>
+
+          <article class="card reveal reveal-delay-2">
+            <p class="section-label" style="margin-bottom:0.75rem;">Arquitetura Conversacional</p>
+            <h3 style="margin-bottom:0.75rem;">Chatbots & Automação</h3>
+            <p style="color:var(--muted); font-size:0.88rem; line-height:1.7;">
+              Arquitetou fluxos conversacionais inteligentes que levaram o canal WhatsApp oficial a 80% de automação, incluindo onboarding com validação biométrica Unico.
+            </p>
+          </article>
+
+          <article class="card reveal reveal-delay-3">
+            <p class="section-label" style="margin-bottom:0.75rem;">Desenvolvimento</p>
+            <h3 style="margin-bottom:0.75rem;">C# · .NET · CQRS · Git</h3>
+            <p style="color:var(--muted); font-size:0.88rem; line-height:1.7;">
+              Desenvolveu endpoint em API interna usando C# e padrão CQRS. Atua em plataformas low-code e .NET, com versionamento via Git no dia a dia.
+            </p>
+          </article>
+
+        </div>
+
+        <div style="text-align:center; margin-top:3rem;">
+          <a href="experiencia.html" class="btn btn-outline reveal">Ver experiência completa →</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ══ FOOTER ═════════════════════════════════════════════════ -->
+  <footer>
+    <p>© 2025 Ana Paula Micheleto · Feito com HTML5, CSS3 & JavaScript puro ·
+      <a href="https://linkedin.com/in/amicheleto" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
